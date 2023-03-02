@@ -2,10 +2,10 @@
 El avión
 
 Hecho por:
-Joskeiber Eduardo león
-Deninn Gioel Calle Restrepo
-Juan pablo González feria
-Johan Santiago Benites villa
+Joskeiber Eduardo león,
+Deninn Gioel Calle Restrepo,
+Juan pablo González feria,
+Johan Santiago Benites villa.
 
 Profesor: Juan Carlos Pérez P.
 
